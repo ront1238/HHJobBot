@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>HeadHunter Vacancy</title>
+    <link>https://hh.ru</link>
+    <description>HeadHunter Vacancy</description>
+    <item>
+      <pubDate>2026-12-18T18:33:01.928+03:00</pubDate>
+      <title>Специалист поддержки</title>
+      <link>https://hh.ru/vacancy/133821276</link>
+      <guid isPermaLink="true">https://hh.ru/vacancy/133821276</guid>
+      <description><![CDATA[<p>Вакансия компании: «Контур»</p> <p>Создана: 18.12.2026</p> <p>Регион: Екатеринбург</p> <p>Предполагаемый уровень месячного дохода: от 46 000 до 70 000 ₽</p>]]></description>
+    </item>
+    <item>
+      <pubDate>2026-12-22T13:55:24.846+03:00</pubDate>
+      <title>AI-инженер по автоматизации бизнес-процессов</title>
+      <link>https://hh.ru/vacancy/139778414</link>
+      <guid isPermaLink="true">https://hh.ru/vacancy/139778414</guid>
+      <description><![CDATA[<p>Вакансия компании: ПЭК / Офис</p> <p>Создана: 22.12.2026</p> <p>Регион: Москва</p> <p>Предполагаемый уровень месячного дохода: не указан</p>]]></description>
+    </item>
+    <item>
+      <pubDate>2026-12-21T18:21:35.538+03:00</pubDate>
+      <title>Руководитель направления</title>
+      <link>https://hh.ru/vacancy/140909609</link>
+      <guid isPermaLink="true">https://hh.ru/vacancy/140909609</guid>
+      <description><![CDATA[<p>Вакансия компании: Жаров Максим Валерьевич</p> <p>Создана: 21.12.2026</p> <p>Регион: Санкт-Петербург</p> <p>Предполагаемый уровень месячного дохода: до 8 000 €</p>]]></description>
+    </item>
+    <item>
+      <pubDate>2026-12-23T11:20:00.000+03:00</pubDate>
+      <title>Контент-модератор (удалённо)</title>
+      <link>https://hh.ru/vacancy/140000001</link>
+      <guid isPermaLink="true">https://hh.ru/vacancy/140000001</guid>
+      <description><![CDATA[<p>Вакансия компании: ООО «Ромашка», IT</p> <p>Создана: 23.12.2026</p> <p>Регион: Нальчик</p> <p>Предполагаемый уровень месячного дохода: от 55 000 ₽ на руки</p>]]></description>
+    </item>
+    <item>
+      <pubDate>2026-12-23T11:20:00.000+03:00</pubDate>
+      <title>Дубль первой вакансии</title>
+      <link>https://hh.ru/vacancy/133821276</link>
+      <guid isPermaLink="true">https://hh.ru/vacancy/133821276</guid>
+      <description><![CDATA[<p>Вакансия компании: «Контур»</p>]]></description>
+    </item>
+    <item>
+      <pubDate>2026-12-23T11:20:00.000+03:00</pubDate>
+      <title>Элемент без ссылки на вакансию</title>
+      <link>https://hh.ru/article/123</link>
+      <guid>https://hh.ru/article/123</guid>
+      <description><![CDATA[<p>Регион: Москва</p>]]></description>
+    </item>
+  </channel>
+</rss>

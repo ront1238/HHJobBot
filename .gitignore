@@ -1,0 +1,32 @@
+# Окружение
+.venv/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Логи и временные файлы
+logs/*
+!logs/.gitkeep
+*.tmp
+*.log
+
+# Локальная БД и служебные файлы SQLite
+database/*.db
+database/*.db-*
+database/*.sqlite
+database/*.sqlite-*
+
+# IDE
+.idea/
+.vscode/
+
+database/found_vacancies.json
